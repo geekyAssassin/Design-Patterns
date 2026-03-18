@@ -46,7 +46,7 @@ If we later add trendy pizzas such as `VeggiePizza` or `ClamPizza`, we would kee
 
 Clearly, the part of the code that decides **which concrete class to instantiate** is polluting the business flow and preventing the method from being closed for modification.
 
-![Iteration 1: Concrete pizza creation](./images/iteration1.png)
+![Iteration 1: Concrete pizza creation](./1st_Iteration.png)
 
 ## Encapsulating object creation (Simple Factory)
 
@@ -87,7 +87,7 @@ class PizzaStore {
 
 > **Note:** Some designs use a static method to define a simple factory. This is called a _static factory_. You do not need to instantiate the factory object, but the disadvantage is that you cannot subclass and change the behavior of the creation method.
 
-![Iteration 2: Simple factory](./images/iteration2.png)
+![Iteration 2: Simple factory](./2nd_Iteration.png)
 
 ## Franchising the store (Factory Method)
 
@@ -100,7 +100,7 @@ To support multiple franchises, we can use the **Factory Method Pattern**. The i
 
 This lets each franchise localize the pizza-making logic and still reuse the shared `orderPizza()` process.
 
-![Iteration 3: Factory Method / Franchise variations](./images/iteration3.png)
+![Iteration 3: Factory Method / Franchise variations](./3rd_Iteration.png)
 
 ## Factory Pattern (Key ideas)
 
@@ -115,4 +115,4 @@ For example, in this pattern:
 - `createPizza()` is the **factory method**.
 - Each concrete `PizzaStore` subclass creates region-specific `Pizza` objects.
 
-![Factory Pattern diagram](./images/factory_pattern.png)
+![Factory Pattern diagram](./Factory_Pattern.png)
