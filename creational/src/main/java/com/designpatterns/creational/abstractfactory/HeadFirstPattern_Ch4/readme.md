@@ -89,9 +89,6 @@ The Abstract Factory provides an interface for creating a related family of prod
 
 ## Visual Reference
 
-<picture>
-  <source srcset="abstract_factory_canonical.svg" type="image/svg+xml">
-  <img src="abstract_factory_canonical.svg" alt="Abstract Factory UML" style="max-width: 100%; height: auto;" />
-</picture>
+![Abstract Factory UML](abstract_factory_canonical.png)
 
-> If your Markdown renderer does not support inline SVG, the image may not display. As an alternative, you can open `abstract_factory_canonical.svg` directly in a browser or convert it to PNG (`convert abstract_factory_canonical.svg abstract_factory_canonical.png`).
+> This uses `abstract_factory_canonical.png` for widest compatibility across Markdown viewers. If the image is missing, make sure the file lives in the same folder as this README.
