@@ -18,3 +18,5 @@ target/
 .env.production
 # exclude all the .env.* files
 .env.*
+# exclude all the out folders and their contents
+.out/
